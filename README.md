@@ -26,3 +26,15 @@ python -m unittest discover -s tests -v
 ## Real-World Deployment
 - **Docker:** `docker build -t student-dashboard . && docker run -p 8000:8000 student-dashboard`
 - **Render:** Push to GitHub and connect using the included `render.yaml`.
+
+## Screenshots
+
+[Screenshot%20(411].png)
+[Screenshot%20(412].png)
+[Screenshot%20(413].png)
+[Screenshot%20(414].png)
+[Screenshot%20(415].png)
+[Screenshot%20(416].png)
+[Screenshot%20(417].png)
+[Screenshot%20(418].png)
+[Screenshot%20(419].png)
